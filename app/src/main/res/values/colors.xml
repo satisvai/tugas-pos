@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_ink">#18222F</color>
+    <color name="brand_ink_subtle">#2C3A4D</color>
+    <color name="brand_on_ink">#FFFFFF</color>
+
+    <color name="brand_accent">#C2410C</color>
+    <color name="brand_accent_dark">#9A3412</color>
+    <color name="brand_accent_soft">#FFEDD5</color>
+    <color name="brand_on_accent">#FFFFFF</color>
+    <color name="brand_on_accent_soft">#7C2D12</color>
+
+    <color name="surface_canvas">#F6F5F0</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_muted">#EEECE4</color>
+    <color name="surface_outline">#E2DFD5</color>
+
+    <color name="text_primary">#18222F</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_muted">#6B7280</color>
+
+    <color name="status_ok">#15803D</color>
+    <color name="status_ok_soft">#DCFCE7</color>
+    <color name="status_warn">#B45309</color>
+    <color name="status_warn_soft">#FEF3C7</color>
+    <color name="status_danger">#B91C1C</color>
+    <color name="status_danger_soft">#FEE2E2</color>
+    <color name="status_info">#1D4ED8</color>
+    <color name="status_info_soft">#DBEAFE</color>
+
+    <color name="nav_indicator">#FFEDD5</color>
+    <color name="nav_icon_inactive">#6B7280</color>
+</resources>

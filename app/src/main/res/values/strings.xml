@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KasirKu POS</string>
+
+    <string name="nav_pos">Kasir</string>
+    <string name="nav_inventory">Stok</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_report">Kelola</string>
+
+    <string name="hint_search_product">Cari nama produk atau SKU</string>
+    <string name="category_all">Semua</string>
+    <string name="category_coffee">Kopi</string>
+    <string name="category_drink">Minuman</string>
+    <string name="category_food">Makanan</string>
+    <string name="category_snack">Snack</string>
+
+    <string name="filter_stock_all">Semua</string>
+    <string name="filter_stock_low">Stok Menipis</string>
+    <string name="filter_stock_out">Stok Habis</string>
+
+    <string name="action_add">Tambah</string>
+    <string name="action_checkout">Checkout</string>
+    <string name="action_clear_cart">Kosongkan</string>
+    <string name="action_undo">Batal</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_stock_in">Masuk</string>
+    <string name="action_stock_out">Keluar</string>
+    <string name="action_mutations">Mutasi</string>
+    <string name="action_new_product">Produk Baru</string>
+    <string name="action_pay_now">Proses Bayar</string>
+    <string name="action_share_receipt">Bagikan Struk</string>
+    <string name="action_new_transaction">Transaksi Baru</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_save_product">Simpan Produk</string>
+    <string name="action_save_changes">Simpan Perubahan</string>
+    <string name="action_save_store">Simpan Profil Toko</string>
+    <string name="action_confirm_stock_in">Simpan Barang Masuk</string>
+    <string name="action_confirm_stock_out">Simpan Barang Keluar</string>
+
+    <string name="title_inventory">Mini Inventory</string>
+    <string name="title_checkout">Pembayaran</string>
+    <string name="title_receipt">Struk Transaksi</string>
+    <string name="title_history">Riwayat Transaksi</string>
+    <string name="title_report">Backoffice &amp; Laporan</string>
+    <string name="title_add_product">Tambah Produk Baru</string>
+    <string name="title_edit_product">Edit Produk</string>
+    <string name="title_stock_history">Riwayat Mutasi Stok</string>
+    <string name="title_cart_sheet">Detail Keranjang</string>
+
+    <string name="label_stock_pill">Stok %1$d</string>
+    <string name="label_stock_low_pill">Menipis %1$d</string>
+    <string name="label_out_of_stock">Habis</string>
+    <string name="label_cart_item_count">%1$d item</string>
+    <string name="label_tap_view_cart">Ketuk untuk lihat detail</string>
+
+    <string name="label_total_sku">Total SKU</string>
+    <string name="label_low_stock_count">Stok Menipis</string>
+    <string name="label_asset_value">Nilai Aset Stok (HPP)</string>
+    <string name="label_cost_price_short">HPP %1$s</string>
+    <string name="label_sell_price_short">Jual %1$s</string>
+    <string name="label_margin_pill">Margin +%1$s (%2$d%%)</string>
+
+    <string name="dialog_stock_in_title">Barang Masuk: %1$s</string>
+    <string name="dialog_stock_in_subtitle">Stok saat ini: %1$d unit</string>
+    <string name="hint_qty_in">Jumlah barang masuk</string>
+    <string name="hint_update_cost">Harga beli / HPP terbaru (opsional)</string>
+    <string name="hint_update_sell">Harga jual terbaru (opsional)</string>
+    <string name="hint_stock_in_note">Catatan / Supplier (mis. Supplier Kopi)</string>
+
+    <string name="dialog_stock_out_title">Barang Keluar: %1$s</string>
+    <string name="hint_qty_out">Jumlah dikurangi (maks. %1$d)</string>
+    <string name="hint_stock_out_note">Alasan (mis. Rusak / Expired / Opname)</string>
+
+    <string name="label_order_summary">Ringkasan Pesanan</string>
+    <string name="label_discount_section">Diskon Member / Promo</string>
+    <string name="label_discount_0">Tanpa Diskon</string>
+    <string name="label_discount_5">Diskon 5%%</string>
+    <string name="label_discount_10">Diskon 10%%</string>
+    <string name="label_payment_method">Metode Pembayaran</string>
+    <string name="method_all">Semua</string>
+    <string name="method_cash">Tunai</string>
+    <string name="method_qris">QRIS</string>
+    <string name="method_transfer">Transfer</string>
+    <string name="label_paid_amount">Nominal Dibayar (Rp)</string>
+    <string name="label_exact_cash">Uang Pas</string>
+    <string name="label_cash_20k">Rp 20.000</string>
+    <string name="label_cash_50k">Rp 50.000</string>
+    <string name="label_cash_100k">Rp 100.000</string>
+    <string name="label_subtotal">Subtotal</string>
+    <string name="label_discount_percent">Diskon (%1$d%%)</string>
+    <string name="label_tax">PPN (11%%)</string>
+    <string name="label_grand_total">Total Bayar</string>
+    <string name="label_paid">Dibayar</string>
+    <string name="label_change">Kembalian</string>
+    <string name="label_payment_shortage">Kurang %1$s</string>
+
+    <string name="receipt_success_title">Pembayaran Berhasil</string>
+    <string name="receipt_success_subtitle">Stok produk telah diperbarui otomatis</string>
+    <string name="receipt_thank_you">Terima kasih telah berbelanja!</string>
+    <string name="chooser_share_receipt">Bagikan struk melalui</string>
+
+    <string name="label_total_transactions">Transaksi</string>
+    <string name="label_total_revenue">Total Omzet</string>
+    <string name="label_total_profit">Estimasi Laba</string>
+    <string name="label_total_hpp">Total Modal (HPP)</string>
+    <string name="label_top_products">Produk Terlaris</string>
+    <string name="label_low_stock_alert">Perlu Restock Segera</string>
+    <string name="label_store_settings">Pengaturan Toko &amp; Tema</string>
+    <string name="label_dark_mode">Mode Gelap</string>
+    <string name="hint_store_name">Nama Toko</string>
+    <string name="hint_store_address">Alamat pada Struk</string>
+
+    <string name="empty_products_title">Produk tidak ditemukan</string>
+    <string name="empty_products_subtitle">Ubah kata kunci pencarian atau tambah produk baru di tab Stok.</string>
+    <string name="empty_inventory_title">Tidak ada barang di filter ini</string>
+    <string name="empty_inventory_subtitle">Pilih filter Semua atau tambahkan produk baru ke inventory.</string>
+    <string name="empty_history_title">Belum ada transaksi</string>
+    <string name="empty_history_subtitle">Selesaikan transaksi pertama dari tab Kasir agar muncul di sini.</string>
+    <string name="empty_movements_title">Belum ada mutasi stok</string>
+    <string name="empty_movements_subtitle">Riwayat barang masuk, keluar, dan penjualan akan tercatat otomatis.</string>
+    <string name="empty_top_products">Belum ada data penjualan. Mulai transaksi di tab Kasir.</string>
+    <string name="empty_low_stock">Semua stok produk dalam kondisi aman.</string>
+
+    <string name="hint_product_sku">Kode SKU (opsional, otomatis jika kosong)</string>
+    <string name="hint_product_name">Nama Produk (mis. Es Kopi Pandan)</string>
+    <string name="hint_product_category">Kategori</string>
+    <string name="hint_product_cost">Harga Beli / HPP (Rp)</string>
+    <string name="hint_product_price">Harga Jual (Rp)</string>
+    <string name="hint_product_stock">Stok Awal</string>
+    <string name="hint_product_min_stock">Batas Peringatan Stok Menipis</string>
+    <string name="label_margin_preview">Estimasi margin: %1$s (%2$d%%)</string>
+
+    <string name="error_product_name_required">Nama produk wajib diisi</string>
+    <string name="error_product_price_invalid">Harga jual harus lebih dari 0</string>
+    <string name="error_product_cost_invalid">Harga beli tidak boleh negatif</string>
+    <string name="error_product_stock_invalid">Stok tidak boleh negatif</string>
+    <string name="error_qty_invalid">Masukkan jumlah lebih dari 0</string>
+
+    <string name="msg_cart_cleared">Keranjang dikosongkan</string>
+    <string name="msg_stock_limit_reached">Jumlah sudah mencapai batas stok tersedia</string>
+    <string name="msg_payment_insufficient">Nominal pembayaran masih kurang dari total bayar</string>
+    <string name="msg_product_added">Produk baru tersimpan ke inventory</string>
+    <string name="msg_product_updated">Data produk berhasil diperbarui</string>
+    <string name="msg_product_deleted">Produk dihapus dari inventory</string>
+    <string name="msg_stock_in_saved">Stok +%1$d berhasil ditambahkan</string>
+    <string name="msg_stock_out_saved">Stok -%1$d berhasil dikurangi</string>
+    <string name="msg_history_deleted">Transaksi berhasil dihapus</string>
+    <string name="msg_all_history_cleared">Semua riwayat transaksi dihapus</string>
+    <string name="msg_store_saved">Profil toko berhasil disimpan</string>
+
+    <string name="dialog_confirm_payment_title">Konfirmasi Pembayaran</string>
+    <string name="dialog_confirm_payment_message">Metode: %1$s\nTotal Bayar: %2$s\nDibayar: %3$s\nKembalian: %4$s\n\nSelesaikan transaksi ini?</string>
+    <string name="dialog_delete_product_title">Hapus Produk?</string>
+    <string name="dialog_delete_product_message">Produk %1$s akan dihapus dari daftar inventory.</string>
+    <string name="dialog_delete_history_title">Hapus Transaksi?</string>
+    <string name="dialog_delete_history_message">Invoice %1$s akan dihapus dari riwayat.</string>
+    <string name="dialog_clear_all_history_title">Hapus Semua Riwayat?</string>
+    <string name="dialog_clear_all_history_message">Semua catatan transaksi akan dihapus permanen.</string>
+
+    <string name="title_tax_discount_config">Pajak, Biaya &amp; Diskon</string>
+    <string name="tab_tax_charge">Pajak &amp; Biaya</string>
+    <string name="tab_discount_custom">Diskon Custom</string>
+    <string name="info_fnb_tax_indonesia">Default F&amp;B Indonesia: PBJT / PB1 Restoran 10%% (UU HKPD). Biaya layanan dihitung sebelum pajak.</string>
+    <string name="action_add_tax_charge">Tambah Pajak / Biaya</string>
+    <string name="action_add_discount">Buat Diskon Baru</string>
+    <string name="action_manage_tax_discount">Kelola Pajak &amp; Diskon</string>
+    <string name="action_configure_short">Atur</string>
+    <string name="action_item_discount">Diskon</string>
+    <string name="action_remove_discount">Hapus Diskon</string>
+    <string name="action_apply_discount">Terapkan Diskon</string>
+    <string name="action_custom_discount">Custom</string>
+
+    <string name="label_tax_and_charges">Pajak &amp; Biaya Tambahan</string>
+    <string name="label_item_discount_saved">Diskon Per Item</string>
+    <string name="label_type_tax">Pajak</string>
+    <string name="label_type_charge">Biaya Lain</string>
+    <string name="label_value_percent">Persen (%)</string>
+    <string name="label_value_fixed">Nominal (Rp)</string>
+    <string name="label_scope_both">Item &amp; Transaksi</string>
+    <string name="label_scope_item">Per Item</string>
+    <string name="label_scope_transaction">Per Transaksi</string>
+
+    <string name="hint_tax_name">Nama (mis. PB1, Service Charge, Kemasan)</string>
+    <string name="hint_tax_value">Tarif (mis. 10 untuk 10%% atau 2000)</string>
+    <string name="hint_discount_name">Nama Promo (mis. Member VIP, Jumat Berkah)</string>
+    <string name="hint_discount_value">Nilai Diskon (%% atau Rp)</string>
+    <string name="hint_product_default_discount">Diskon Default Produk %% (opsional)</string>
+
+    <string name="dialog_item_discount_title">Diskon Item: %1$s</string>
+    <string name="dialog_tx_discount_title">Diskon Transaksi Custom</string>
+    <string name="label_pick_preset">Pilih Preset Diskon</string>
+    <string name="label_manual_discount">Atau Input Manual</string>
+    <string name="error_name_required">Nama wajib diisi</string>
+    <string name="error_value_invalid">Nilai harus lebih dari 0</string>
+    <string name="error_percent_range">Persentase harus 1 sampai 100</string>
+    <string name="msg_tax_added">Pajak / biaya baru disimpan</string>
+    <string name="msg_tax_deleted">Pajak / biaya dihapus</string>
+    <string name="msg_discount_added">Diskon baru disimpan</string>
+    <string name="msg_discount_deleted">Diskon dihapus</string>
+    <string name="label_tax_discount_card_title">Pajak, Biaya &amp; Diskon</string>
+    <string name="label_tax_discount_summary">%1$d pajak/biaya aktif • %2$d promo diskon aktif</string>
+
+    <string name="title_manage_categories">Kategori Produk</string>
+    <string name="title_manage_discounts">Diskon &amp; Promo</string>
+    <string name="title_manage_taxes">Pajak &amp; Biaya</string>
+    <string name="label_backoffice_section">Master Data Backoffice</string>
+    <string name="menu_cat_title">Kategori Produk</string>
+    <string name="menu_cat_sub">%1$d kategori terdaftar</string>
+    <string name="menu_disc_title">Diskon &amp; Promo</string>
+    <string name="menu_disc_sub">%1$d promo aktif (item &amp; transaksi)</string>
+    <string name="menu_tax_title">Pajak &amp; Biaya Layanan</string>
+    <string name="menu_tax_sub">%1$d pajak/biaya aktif</string>
+    <string name="menu_inv_title">Produk &amp; Inventory</string>
+    <string name="menu_inv_sub">%1$d SKU • Kelola stok &amp; barang masuk</string>
+    <string name="action_add_category">Tambah Kategori</string>
+    <string name="dialog_add_category_title">Kategori Baru</string>
+    <string name="dialog_edit_category_title">Ubah Nama Kategori</string>
+    <string name="hint_category_name">Nama Kategori (mis. Pastry, Sembako)</string>
+    <string name="label_category_product_count">%1$d produk</string>
+    <string name="msg_category_added">Kategori baru ditambahkan</string>
+    <string name="msg_category_exists">Kategori sudah ada</string>
+    <string name="msg_category_renamed">Kategori diperbarui</string>
+    <string name="msg_category_deleted">Kategori dihapus</string>
+    <string name="dialog_delete_category_title">Hapus Kategori?</string>
+    <string name="dialog_delete_category_message">Kategori %1$s akan dihapus. Produk di dalamnya akan dipindahkan ke kategori Umum.</string>
+    <string name="label_tax_exclusive">Eksklusif (di luar harga)</string>
+    <string name="label_tax_inclusive">Inklusif (termasuk harga)</string>
+    <string name="empty_categories">Belum ada kategori. Tambahkan kategori pertama di bawah.</string>
+    <string name="empty_discounts">Belum ada promo diskon. Buat diskon pertama di bawah.</string>
+    <string name="empty_taxes">Belum ada pajak atau biaya. Tambahkan di bawah.</string>
+    <string name="empty_item_discounts_hint">Belum ada preset diskon item aktif. Buat dulu di tab Kelola -> Diskon &amp; Promo.</string>
+    <string name="label_active_taxes_note">Pajak &amp; biaya dihitung otomatis sesuai pengaturan Backoffice.</string>
+
+    <string name="label_product_photo">Foto Produk</string>
+    <string name="action_pick_gallery">Galeri</string>
+    <string name="action_take_camera">Kamera</string>
+    <string name="action_remove_photo">Hapus Foto</string>
+    <string name="hint_no_photo">Belum ada foto produk</string>
+    <string name="msg_photo_failed">Gagal memuat foto yang dipilih</string>
+</resources>
